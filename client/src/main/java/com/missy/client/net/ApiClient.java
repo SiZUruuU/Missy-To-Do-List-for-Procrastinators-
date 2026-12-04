@@ -140,7 +140,7 @@ public class ApiClient {
         } catch (IOException e) {
             throw new ApiClientException(
                 0,
-                "Cannot reach MISSY server at " + baseUrl + ". Make sure 'mvn -pl server exec:java' is running."
+                "Cannot reach MISSY server at " + baseUrl + ". If the cloud server was sleeping, wait ~30 seconds and try again."
             );
         }
     }
