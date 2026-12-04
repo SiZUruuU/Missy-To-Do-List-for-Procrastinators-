@@ -1,3 +1,5 @@
+# Copy this file to config.properties (gitignored) and enter your local credentials.
 db.url=jdbc:postgresql://localhost:5432/missydb
 db.user=missyapp
-db.password=123
+db.password=YOUR_MISSYAPP_PASSWORD
+server.port=7070
