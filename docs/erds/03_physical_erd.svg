@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2220" height="1480" viewBox="0 0 2220 1480">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="110%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0F172A" flood-opacity="0.09"/>
+    </filter>
+  </defs>
+  <rect x="0" y="0" width="2220" height="1480" fill="#F8FAFC"/>
+  
+    <rect x="0" y="0" width="2220" height="82" fill="#0F172A"/>
+    <text x="36" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">MISSY TO-DO — Physical ERD (PostgreSQL 3NF Schema)</text>
+    <text x="36" y="61" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#94A3B8">CS 213 SA 3 | Exact tables, columns, PostgreSQL types, ON DELETE actions, CHECK &amp; partial unique constraints</text>
+    <rect x="1397.2" y="26" width="137.2" height="26" rx="13" fill="#312E81"/><text x="1465.8" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Identity &amp; Audit</text><rect x="1544.4" y="26" width="151.6" height="26" rx="13" fill="#115E59"/><text x="1620.2" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Tasks &amp; Mini-Tasks</text><rect x="1706.0" y="26" width="137.2" height="26" rx="13" fill="#92400E"/><text x="1774.6" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Points &amp; Streaks</text><rect x="1853.2" y="26" width="144.4" height="26" rx="13" fill="#6B21A8"/><text x="1925.4" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Gacha &amp; Cosmetics</text><rect x="2007.6" y="26" width="180.4" height="26" rx="13" fill="#1E40AF"/><text x="2097.8" y="43" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF">Collaborative Projects</text>
+    
+    <g>
+      <path d="M 790.0 208.0 L 790.0 310.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="797.5" y1="215.0" x2="782.5" y2="215.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="797.5" y1="221.0" x2="782.5" y2="221.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="790.0" y1="298.0" x2="783.0" y2="310.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="790.0" y1="298.0" x2="797.0" y2="310.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="790.0" y1="298.0" x2="790.0" y2="310.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="790.0" cy="292.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="722.2" y="250.0" width="135.6" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="790.0" y="264.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">has role [RESTRICT]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 885.0 310.0 L 885.0 210.0 L 1180.0 209.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-dasharray="6 4" stroke-linejoin="round"/>
+      <line x1="877.5" y1="303.0" x2="892.5" y2="303.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="885.0" cy="295.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <line x1="1168.0" y1="209.0" x2="1180.0" y2="216.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="209.0" x2="1180.0" y2="202.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="209.0" x2="1180.0" y2="209.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1162.0" cy="209.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="956.8" y="200.0" width="116.4" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1015.0" y="214.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">actor [SET NULL]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 620.0 364.0 L 471.0 364.0 L 471.0 197.0 L 410.0 197.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="613.0" y1="371.5" x2="613.0" y2="356.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="607.0" y1="371.5" x2="607.0" y2="356.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="422.0" y1="197.0" x2="410.0" y2="190.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="422.0" y1="197.0" x2="410.0" y2="204.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="422.0" y1="197.0" x2="410.0" y2="197.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="428.0" cy="197.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="419.2" y="235.0" width="103.6" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="471.0" y="249.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">owns [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 240.0 274.0 L 247.5 345.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-dasharray="6 4" stroke-linejoin="round"/>
+      <line x1="247.5" y1="281.0" x2="232.5" y2="281.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="240.0" cy="289.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <line x1="247.5" y1="333.0" x2="240.5" y2="345.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="247.5" y1="333.0" x2="254.5" y2="345.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="247.5" y1="333.0" x2="247.5" y2="345.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="247.5" cy="327.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="178.6" y="295.0" width="122.8" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="240.0" y="309.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">groups [SET NULL]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 620.0 394.0 L 511.0 394.0 L 511.0 463.0 L 425.0 463.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="613.0" y1="401.5" x2="613.0" y2="386.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="607.0" y1="401.5" x2="607.0" y2="386.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="437.0" y1="463.0" x2="425.0" y2="456.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="437.0" y1="463.0" x2="425.0" y2="470.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="437.0" y1="463.0" x2="425.0" y2="463.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="443.0" cy="463.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="467.2" y="405.0" width="103.6" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="519.0" y="419.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">owns [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 247.5 631.0 L 240.0 690.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="255.0" y1="638.0" x2="240.0" y2="638.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="255.0" y1="644.0" x2="240.0" y2="644.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="240.0" y1="678.0" x2="233.0" y2="690.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.0" y1="678.0" x2="247.0" y2="690.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="240.0" y1="678.0" x2="240.0" y2="690.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="240.0" cy="672.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="175.4" y="646.0" width="129.2" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="240.0" y="660.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">contains [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 620.0 429.0 L 551.0 429.0 L 551.0 994.0 L 410.0 994.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="613.0" y1="436.5" x2="613.0" y2="421.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="607.0" y1="436.5" x2="607.0" y2="421.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="422.0" y1="994.0" x2="410.0" y2="987.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="422.0" y1="994.0" x2="410.0" y2="1001.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="422.0" y1="994.0" x2="410.0" y2="994.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="428.0" cy="994.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="492.8" y="805.0" width="116.4" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="551.0" y="819.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">ledger [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 70.0 488.0 L 36.0 488.0 L 36.0 1009.0 L 70.0 1009.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-dasharray="6 4" stroke-linejoin="round"/>
+      <line x1="63.0" y1="495.5" x2="63.0" y2="480.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="55.0" cy="488.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <line x1="58.0" y1="1009.0" x2="70.0" y2="1016.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="58.0" y1="1009.0" x2="70.0" y2="1002.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="58.0" y1="1009.0" x2="70.0" y2="1009.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="52.0" cy="1009.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="15.4" y="855.0" width="129.2" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="80.0" y="869.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">task_id [SET NULL]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 790.0 508.0 L 790.0 650.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="797.5" y1="515.0" x2="782.5" y2="515.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="797.5" y1="521.0" x2="782.5" y2="521.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="782.5" y1="643.0" x2="797.5" y2="643.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="790.0" cy="635.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="712.6" y="569.0" width="154.8" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="790.0" y="583.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">streak (1:1) [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 960.0 451.0 L 1004.0 451.0 L 1004.0 917.0 L 1180.0 917.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="967.0" y1="443.5" x2="967.0" y2="458.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="973.0" y1="443.5" x2="973.0" y2="458.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1168.0" y1="917.0" x2="1180.0" y2="924.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="917.0" x2="1180.0" y2="910.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="917.0" x2="1180.0" y2="917.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1162.0" cy="917.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="945.8" y="810.0" width="116.4" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1004.0" y="824.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">member [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 960.0 1153.0 L 1350.0 1153.0 L 1350.0 1014.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="967.0" y1="1145.5" x2="967.0" y2="1160.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="973.0" y1="1145.5" x2="973.0" y2="1160.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1350.0" y1="1026.0" x2="1357.0" y2="1014.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1350.0" y1="1026.0" x2="1343.0" y2="1014.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1350.0" y1="1026.0" x2="1350.0" y2="1014.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1357.5" y1="1029.0" x2="1342.5" y2="1029.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <rect x="1220.8" y="1045.0" width="148.4" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1295.0" y="1059.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">has members [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 960.0 1222.0 L 1180.0 1222.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="967.0" y1="1214.5" x2="967.0" y2="1229.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="973.0" y1="1214.5" x2="973.0" y2="1229.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1168.0" y1="1222.0" x2="1180.0" y2="1229.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="1222.0" x2="1180.0" y2="1215.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="1222.0" x2="1180.0" y2="1222.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1162.0" cy="1222.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="1023.4" y="1212.0" width="129.2" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1088.0" y="1226.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">contains [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 960.0 473.0 L 1052.0 473.0 L 1052.0 1179.0 L 1180.0 1179.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-dasharray="6 4" stroke-linejoin="round"/>
+      <line x1="967.0" y1="465.5" x2="967.0" y2="480.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="975.0" cy="473.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <line x1="1168.0" y1="1179.0" x2="1180.0" y2="1186.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="1179.0" x2="1180.0" y2="1172.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="1179.0" x2="1180.0" y2="1179.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1162.0" cy="1179.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="977.8" y="985.0" width="148.4" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1052.0" y="999.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">created_by [SET NULL]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 960.0 491.0 L 1100.0 491.0 L 1100.0 1212.0 L 1180.0 1212.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-dasharray="6 4" stroke-linejoin="round"/>
+      <line x1="967.0" y1="483.5" x2="967.0" y2="498.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="975.0" cy="491.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <line x1="1168.0" y1="1212.0" x2="1180.0" y2="1219.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="1212.0" x2="1180.0" y2="1205.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="1212.0" x2="1180.0" y2="1212.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1162.0" cy="1212.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="1034.6" y="1065.0" width="154.8" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1112.0" y="1079.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">assigned_to [SET NULL]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 1940.0 296.0 L 1940.0 380.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="1947.5" y1="303.0" x2="1932.5" y2="303.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1947.5" y1="309.0" x2="1932.5" y2="309.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1940.0" y1="368.0" x2="1933.0" y2="380.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1940.0" y1="368.0" x2="1947.0" y2="380.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1940.0" y1="368.0" x2="1940.0" y2="380.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1940.0" cy="362.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="1885.0" y="328.0" width="110.0" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1940.0" y="342.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">pool [RESTRICT]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 960.0 419.0 L 1100.0 419.0 L 1100.0 648.0 L 1180.0 648.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="967.0" y1="411.5" x2="967.0" y2="426.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="973.0" y1="411.5" x2="973.0" y2="426.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1168.0" y1="648.0" x2="1180.0" y2="655.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="648.0" x2="1180.0" y2="641.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1168.0" y1="648.0" x2="1180.0" y2="648.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1162.0" cy="648.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="1055.0" y="550.0" width="110.0" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1110.0" y="564.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">pulls [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 1770.0 208.0 L 1578.0 208.0 L 1578.0 535.0 L 1410.0 535.0 L 1410.0 580.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="1763.0" y1="215.5" x2="1763.0" y2="200.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1757.0" y1="215.5" x2="1757.0" y2="200.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1410.0" y1="568.0" x2="1403.0" y2="580.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1410.0" y1="568.0" x2="1417.0" y2="580.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1410.0" y1="568.0" x2="1410.0" y2="580.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1410.0" cy="562.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="1516.6" y="330.0" width="122.8" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1578.0" y="344.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">banner [RESTRICT]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 1770.0 459.0 L 1642.0 459.0 L 1642.0 653.0 L 1520.0 653.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="1763.0" y1="466.5" x2="1763.0" y2="451.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1757.0" y1="466.5" x2="1757.0" y2="451.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1532.0" y1="653.0" x2="1520.0" y2="646.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1532.0" y1="653.0" x2="1520.0" y2="660.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1532.0" y1="653.0" x2="1520.0" y2="653.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1538.0" cy="653.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="1561.4" y="595.0" width="161.2" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1642.0" y="609.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">won cosmetic [RESTRICT]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 960.0 379.0 L 1022.0 379.0 L 1022.0 515.0 L 1556.0 515.0 L 1556.0 727.0 L 1770.0 727.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="967.0" y1="371.5" x2="967.0" y2="386.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="973.0" y1="371.5" x2="973.0" y2="386.5" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1758.0" y1="727.0" x2="1770.0" y2="734.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1758.0" y1="727.0" x2="1770.0" y2="720.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1758.0" y1="727.0" x2="1770.0" y2="727.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1752.0" cy="727.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="1223.2" y="505.0" width="135.6" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1291.0" y="519.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">owns item [CASCADE]</text>
+    </g>
+    
+
+    <g>
+      <path d="M 1940.0 578.0 L 1940.0 675.0" fill="none" stroke="#475569" stroke-width="1.9" stroke-linejoin="round"/>
+      <line x1="1947.5" y1="585.0" x2="1932.5" y2="585.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1947.5" y1="591.0" x2="1932.5" y2="591.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+      <line x1="1940.0" y1="663.0" x2="1933.0" y2="675.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1940.0" y1="663.0" x2="1947.0" y2="675.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<line x1="1940.0" y1="663.0" x2="1940.0" y2="675.0" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1940.0" cy="657.0" r="4.5" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+      <rect x="1865.8" y="618.0" width="148.4" height="20" rx="4" fill="#FFFFFF" fill-opacity="0.94" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="1940.0" y="632.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#1E293B">granted as [RESTRICT]</text>
+    </g>
+    <g filter="url(#shadow)">
+<rect x="70" y="120" width="340" height="154" rx="8" fill="#FFFFFF" stroke="#115E59" stroke-width="2"/>
+<rect x="70" y="120" width="340" height="34" rx="8" fill="#115E59"/>
+<rect x="70" y="138" width="340" height="16" fill="#115E59"/>
+<text x="82" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">task_groups</text>
+<rect x="78" y="161" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="92.0" y="172.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="128" y="173" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">group_id</text>
+<text x="400" y="173" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="72" y="180" width="336" height="22" fill="#F8FAFC"/>
+<rect x="78" y="183" width="42" height="16" rx="3" fill="#DBEAFE"/>
+<text x="99.0" y="194.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK/UK</text>
+<text x="128" y="195" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">user_id</text>
+<text x="400" y="195" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="78" y="205" width="28" height="16" rx="3" fill="#E0E7FF"/>
+<text x="92.0" y="216.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#3730A3">UK</text>
+<text x="128" y="217" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">group_name</text>
+<text x="400" y="217" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(60)  NN</text>
+<rect x="72" y="224" width="336" height="22" fill="#F8FAFC"/>
+<text x="128" y="239" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">color_hex</text>
+<text x="400" y="239" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(7)  NN</text>
+<text x="128" y="261" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="400" y="261" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="70" y="345" width="355" height="286" rx="8" fill="#FFFFFF" stroke="#115E59" stroke-width="2"/>
+<rect x="70" y="345" width="355" height="34" rx="8" fill="#115E59"/>
+<rect x="70" y="363" width="355" height="16" fill="#115E59"/>
+<text x="82" y="367" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">tasks</text>
+<rect x="78" y="386" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="92.0" y="397.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="128" y="398" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">task_id</text>
+<text x="415" y="398" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="72" y="405" width="351" height="22" fill="#F8FAFC"/>
+<rect x="78" y="408" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="92.0" y="419.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="128" y="420" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">user_id</text>
+<text x="415" y="420" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="78" y="430" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="92.0" y="441.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="128" y="442" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">group_id</text>
+<text x="415" y="442" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NULL</text>
+<rect x="72" y="449" width="351" height="22" fill="#F8FAFC"/>
+<text x="128" y="464" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">title</text>
+<text x="415" y="464" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(120)  NN</text>
+<text x="128" y="486" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">description</text>
+<text x="415" y="486" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(500)  NN</text>
+<rect x="72" y="493" width="351" height="22" fill="#F8FAFC"/>
+<text x="128" y="508" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">deadline</text>
+<text x="415" y="508" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+<text x="128" y="530" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">priority</text>
+<text x="415" y="530" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(10)  NN</text>
+<rect x="72" y="537" width="351" height="22" fill="#F8FAFC"/>
+<text x="128" y="552" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">status</text>
+<text x="415" y="552" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(15)  NN</text>
+<text x="128" y="574" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">reward_points</text>
+<text x="415" y="574" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="72" y="581" width="351" height="22" fill="#F8FAFC"/>
+<text x="128" y="596" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">completed_at</text>
+<text x="415" y="596" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NULL</text>
+<text x="128" y="618" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="415" y="618" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="70" y="690" width="340" height="154" rx="8" fill="#FFFFFF" stroke="#115E59" stroke-width="2"/>
+<rect x="70" y="690" width="340" height="34" rx="8" fill="#115E59"/>
+<rect x="70" y="708" width="340" height="16" fill="#115E59"/>
+<text x="82" y="712" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">mini_tasks</text>
+<rect x="78" y="731" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="92.0" y="742.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="128" y="743" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">mini_task_id</text>
+<text x="400" y="743" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="72" y="750" width="336" height="22" fill="#F8FAFC"/>
+<rect x="78" y="753" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="92.0" y="764.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="128" y="765" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">task_id</text>
+<text x="400" y="765" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<text x="128" y="787" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">title</text>
+<text x="400" y="787" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(120)  NN</text>
+<rect x="72" y="794" width="336" height="22" fill="#F8FAFC"/>
+<text x="128" y="809" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">is_done</text>
+<text x="400" y="809" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">BOOLEAN  NN</text>
+<text x="128" y="831" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">sort_order</text>
+<text x="400" y="831" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="70" y="910" width="340" height="198" rx="8" fill="#FFFFFF" stroke="#92400E" stroke-width="2"/>
+<rect x="70" y="910" width="340" height="34" rx="8" fill="#92400E"/>
+<rect x="70" y="928" width="340" height="16" fill="#92400E"/>
+<text x="82" y="932" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">point_transactions</text>
+<rect x="78" y="951" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="92.0" y="962.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="128" y="963" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">tx_id</text>
+<text x="400" y="963" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="72" y="970" width="336" height="22" fill="#F8FAFC"/>
+<rect x="78" y="973" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="92.0" y="984.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="128" y="985" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">user_id</text>
+<text x="400" y="985" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="78" y="995" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="92.0" y="1006.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="128" y="1007" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">task_id</text>
+<text x="400" y="1007" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NULL</text>
+<rect x="72" y="1014" width="336" height="22" fill="#F8FAFC"/>
+<text x="128" y="1029" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">points_delta</text>
+<text x="400" y="1029" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<text x="128" y="1051" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">reason</text>
+<text x="400" y="1051" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(40)  NN</text>
+<rect x="72" y="1058" width="336" height="22" fill="#F8FAFC"/>
+<text x="128" y="1073" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">note</text>
+<text x="400" y="1073" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(200)  NN</text>
+<text x="128" y="1095" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="400" y="1095" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="620" y="120" width="340" height="88" rx="8" fill="#FFFFFF" stroke="#312E81" stroke-width="2"/>
+<rect x="620" y="120" width="340" height="34" rx="8" fill="#312E81"/>
+<rect x="620" y="138" width="340" height="16" fill="#312E81"/>
+<text x="632" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">roles</text>
+<rect x="628" y="161" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="642.0" y="172.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="678" y="173" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">role_id</text>
+<text x="950" y="173" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="622" y="180" width="336" height="22" fill="#F8FAFC"/>
+<rect x="628" y="183" width="28" height="16" rx="3" fill="#E0E7FF"/>
+<text x="642.0" y="194.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#3730A3">UK</text>
+<text x="678" y="195" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">role_name</text>
+<text x="950" y="195" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(20)  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="620" y="310" width="340" height="198" rx="8" fill="#FFFFFF" stroke="#312E81" stroke-width="2"/>
+<rect x="620" y="310" width="340" height="34" rx="8" fill="#312E81"/>
+<rect x="620" y="328" width="340" height="16" fill="#312E81"/>
+<text x="632" y="332" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">users</text>
+<rect x="628" y="351" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="642.0" y="362.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="678" y="363" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">user_id</text>
+<text x="950" y="363" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="622" y="370" width="336" height="22" fill="#F8FAFC"/>
+<rect x="628" y="373" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="642.0" y="384.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="678" y="385" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">role_id</text>
+<text x="950" y="385" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="628" y="395" width="28" height="16" rx="3" fill="#E0E7FF"/>
+<text x="642.0" y="406.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#3730A3">UK</text>
+<text x="678" y="407" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">username</text>
+<text x="950" y="407" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(50)  NN</text>
+<rect x="622" y="414" width="336" height="22" fill="#F8FAFC"/>
+<rect x="628" y="417" width="28" height="16" rx="3" fill="#E0E7FF"/>
+<text x="642.0" y="428.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#3730A3">UK</text>
+<text x="678" y="429" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">email</text>
+<text x="950" y="429" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(120)  NN</text>
+<text x="678" y="451" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">password_hash</text>
+<text x="950" y="451" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(100)  NN</text>
+<rect x="622" y="458" width="336" height="22" fill="#F8FAFC"/>
+<text x="678" y="473" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">is_active</text>
+<text x="950" y="473" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">BOOLEAN  NN</text>
+<text x="678" y="495" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="950" y="495" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="620" y="650" width="340" height="154" rx="8" fill="#FFFFFF" stroke="#92400E" stroke-width="2"/>
+<rect x="620" y="650" width="340" height="34" rx="8" fill="#92400E"/>
+<rect x="620" y="668" width="340" height="16" fill="#92400E"/>
+<text x="632" y="672" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">user_streaks</text>
+<rect x="628" y="691" width="42" height="16" rx="3" fill="#FEF3C7"/>
+<text x="649.0" y="702.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK/FK</text>
+<text x="678" y="703" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">user_id</text>
+<text x="950" y="703" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="622" y="710" width="336" height="22" fill="#F8FAFC"/>
+<text x="678" y="725" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">current_streak</text>
+<text x="950" y="725" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<text x="678" y="747" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">longest_streak</text>
+<text x="950" y="747" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="622" y="754" width="336" height="22" fill="#F8FAFC"/>
+<text x="678" y="769" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">last_completed_date</text>
+<text x="950" y="769" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">DATE  NULL</text>
+<text x="678" y="791" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">updated_at</text>
+<text x="950" y="791" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="620" y="1110" width="340" height="176" rx="8" fill="#FFFFFF" stroke="#1E40AF" stroke-width="2"/>
+<rect x="620" y="1110" width="340" height="34" rx="8" fill="#1E40AF"/>
+<rect x="620" y="1128" width="340" height="16" fill="#1E40AF"/>
+<text x="632" y="1132" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">projects</text>
+<rect x="628" y="1151" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="642.0" y="1162.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="678" y="1163" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">project_id</text>
+<text x="950" y="1163" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="622" y="1170" width="336" height="22" fill="#F8FAFC"/>
+<rect x="628" y="1173" width="28" height="16" rx="3" fill="#E0E7FF"/>
+<text x="642.0" y="1184.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#3730A3">UK</text>
+<text x="678" y="1185" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">project_code</text>
+<text x="950" y="1185" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(20)  NN</text>
+<text x="678" y="1207" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">name</text>
+<text x="950" y="1207" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(100)  NN</text>
+<rect x="622" y="1214" width="336" height="22" fill="#F8FAFC"/>
+<text x="678" y="1229" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">description</text>
+<text x="950" y="1229" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(500)  NN</text>
+<text x="678" y="1251" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">is_active</text>
+<text x="950" y="1251" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">BOOLEAN  NN</text>
+<rect x="622" y="1258" width="336" height="22" fill="#F8FAFC"/>
+<text x="678" y="1273" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="950" y="1273" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1180" y="120" width="340" height="198" rx="8" fill="#FFFFFF" stroke="#312E81" stroke-width="2"/>
+<rect x="1180" y="120" width="340" height="34" rx="8" fill="#312E81"/>
+<rect x="1180" y="138" width="340" height="16" fill="#312E81"/>
+<text x="1192" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">audit_logs</text>
+<rect x="1188" y="161" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1202.0" y="172.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="1238" y="173" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">log_id</text>
+<text x="1510" y="173" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="1182" y="180" width="336" height="22" fill="#F8FAFC"/>
+<rect x="1188" y="183" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="1202.0" y="194.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="1238" y="195" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">actor_user_id</text>
+<text x="1510" y="195" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NULL</text>
+<text x="1238" y="217" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">action_type</text>
+<text x="1510" y="217" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(50)  NN</text>
+<rect x="1182" y="224" width="336" height="22" fill="#F8FAFC"/>
+<text x="1238" y="239" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">target_entity</text>
+<text x="1510" y="239" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(50)  NN</text>
+<text x="1238" y="261" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">target_id</text>
+<text x="1510" y="261" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NULL</text>
+<rect x="1182" y="268" width="336" height="22" fill="#F8FAFC"/>
+<text x="1238" y="283" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">details</text>
+<text x="1510" y="283" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(255)  NN</text>
+<text x="1238" y="305" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="1510" y="305" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1180" y="580" width="340" height="176" rx="8" fill="#FFFFFF" stroke="#6B21A8" stroke-width="2"/>
+<rect x="1180" y="580" width="340" height="34" rx="8" fill="#6B21A8"/>
+<rect x="1180" y="598" width="340" height="16" fill="#6B21A8"/>
+<text x="1192" y="602" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">gacha_pulls</text>
+<rect x="1188" y="621" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1202.0" y="632.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="1238" y="633" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">pull_id</text>
+<text x="1510" y="633" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="1182" y="640" width="336" height="22" fill="#F8FAFC"/>
+<rect x="1188" y="643" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="1202.0" y="654.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="1238" y="655" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">user_id</text>
+<text x="1510" y="655" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1188" y="665" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="1202.0" y="676.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="1238" y="677" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">banner_id</text>
+<text x="1510" y="677" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1182" y="684" width="336" height="22" fill="#F8FAFC"/>
+<rect x="1188" y="687" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="1202.0" y="698.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="1238" y="699" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">cosmetic_id</text>
+<text x="1510" y="699" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<text x="1238" y="721" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">points_spent</text>
+<text x="1510" y="721" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1182" y="728" width="336" height="22" fill="#F8FAFC"/>
+<text x="1238" y="743" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">pulled_at</text>
+<text x="1510" y="743" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1180" y="860" width="340" height="154" rx="8" fill="#FFFFFF" stroke="#1E40AF" stroke-width="2"/>
+<rect x="1180" y="860" width="340" height="34" rx="8" fill="#1E40AF"/>
+<rect x="1180" y="878" width="340" height="16" fill="#1E40AF"/>
+<text x="1192" y="882" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">project_members</text>
+<rect x="1188" y="901" width="42" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1209.0" y="912.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK/FK</text>
+<text x="1238" y="913" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">project_id</text>
+<text x="1510" y="913" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1182" y="920" width="336" height="22" fill="#F8FAFC"/>
+<rect x="1188" y="923" width="42" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1209.0" y="934.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK/FK</text>
+<text x="1238" y="935" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">user_id</text>
+<text x="1510" y="935" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<text x="1238" y="957" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">project_role</text>
+<text x="1510" y="957" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(20)  NN</text>
+<rect x="1182" y="964" width="336" height="22" fill="#F8FAFC"/>
+<text x="1238" y="979" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">joined_at</text>
+<text x="1510" y="979" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+<text x="1238" y="1001" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">is_active</text>
+<text x="1510" y="1001" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">BOOLEAN  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1180" y="1110" width="355" height="308" rx="8" fill="#FFFFFF" stroke="#1E40AF" stroke-width="2"/>
+<rect x="1180" y="1110" width="355" height="34" rx="8" fill="#1E40AF"/>
+<rect x="1180" y="1128" width="355" height="16" fill="#1E40AF"/>
+<text x="1192" y="1132" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">project_tasks</text>
+<rect x="1188" y="1151" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1202.0" y="1162.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="1238" y="1163" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">project_task_id</text>
+<text x="1525" y="1163" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="1182" y="1170" width="351" height="22" fill="#F8FAFC"/>
+<rect x="1188" y="1173" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="1202.0" y="1184.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="1238" y="1185" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">project_id</text>
+<text x="1525" y="1185" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1188" y="1195" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="1202.0" y="1206.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="1238" y="1207" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_by</text>
+<text x="1525" y="1207" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NULL</text>
+<rect x="1182" y="1214" width="351" height="22" fill="#F8FAFC"/>
+<rect x="1188" y="1217" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="1202.0" y="1228.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="1238" y="1229" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">assigned_to</text>
+<text x="1525" y="1229" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NULL</text>
+<text x="1238" y="1251" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">title</text>
+<text x="1525" y="1251" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(120)  NN</text>
+<rect x="1182" y="1258" width="351" height="22" fill="#F8FAFC"/>
+<text x="1238" y="1273" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">description</text>
+<text x="1525" y="1273" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(500)  NN</text>
+<text x="1238" y="1295" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">deadline</text>
+<text x="1525" y="1295" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+<rect x="1182" y="1302" width="351" height="22" fill="#F8FAFC"/>
+<text x="1238" y="1317" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">priority</text>
+<text x="1525" y="1317" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(10)  NN</text>
+<text x="1238" y="1339" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">status</text>
+<text x="1525" y="1339" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(15)  NN</text>
+<rect x="1182" y="1346" width="351" height="22" fill="#F8FAFC"/>
+<text x="1238" y="1361" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">reward_points</text>
+<text x="1525" y="1361" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<text x="1238" y="1383" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">completed_at</text>
+<text x="1525" y="1383" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NULL</text>
+<rect x="1182" y="1390" width="351" height="22" fill="#F8FAFC"/>
+<text x="1238" y="1405" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="1525" y="1405" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1770" y="120" width="340" height="176" rx="8" fill="#FFFFFF" stroke="#6B21A8" stroke-width="2"/>
+<rect x="1770" y="120" width="340" height="34" rx="8" fill="#6B21A8"/>
+<rect x="1770" y="138" width="340" height="16" fill="#6B21A8"/>
+<text x="1782" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">gacha_banners</text>
+<rect x="1778" y="161" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1792.0" y="172.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="1828" y="173" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">banner_id</text>
+<text x="2100" y="173" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="1772" y="180" width="336" height="22" fill="#F8FAFC"/>
+<rect x="1778" y="183" width="28" height="16" rx="3" fill="#E0E7FF"/>
+<text x="1792.0" y="194.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#3730A3">UK</text>
+<text x="1828" y="195" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">name</text>
+<text x="2100" y="195" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(80)  NN</text>
+<text x="1828" y="217" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">pull_cost</text>
+<text x="2100" y="217" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1772" y="224" width="336" height="22" fill="#F8FAFC"/>
+<text x="1828" y="239" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">remaining_pulls</text>
+<text x="2100" y="239" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<text x="1828" y="261" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">is_active</text>
+<text x="2100" y="261" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">BOOLEAN  NN</text>
+<rect x="1772" y="268" width="336" height="22" fill="#F8FAFC"/>
+<text x="1828" y="283" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="2100" y="283" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1770" y="380" width="340" height="198" rx="8" fill="#FFFFFF" stroke="#6B21A8" stroke-width="2"/>
+<rect x="1770" y="380" width="340" height="34" rx="8" fill="#6B21A8"/>
+<rect x="1770" y="398" width="340" height="16" fill="#6B21A8"/>
+<text x="1782" y="402" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">cosmetics</text>
+<rect x="1778" y="421" width="28" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1792.0" y="432.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK</text>
+<text x="1828" y="433" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">cosmetic_id</text>
+<text x="2100" y="433" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INT IDENTITY  NN</text>
+<rect x="1772" y="440" width="336" height="22" fill="#F8FAFC"/>
+<rect x="1778" y="443" width="28" height="16" rx="3" fill="#DBEAFE"/>
+<text x="1792.0" y="454.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#1E40AF">FK</text>
+<text x="1828" y="455" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">banner_id</text>
+<text x="2100" y="455" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1778" y="465" width="28" height="16" rx="3" fill="#E0E7FF"/>
+<text x="1792.0" y="476.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#3730A3">UK</text>
+<text x="1828" y="477" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">name</text>
+<text x="2100" y="477" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(80)  NN</text>
+<rect x="1772" y="484" width="336" height="22" fill="#F8FAFC"/>
+<text x="1828" y="499" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">category</text>
+<text x="2100" y="499" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(30)  NN</text>
+<text x="1828" y="521" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">rarity</text>
+<text x="2100" y="521" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">VARCHAR(20)  NN</text>
+<rect x="1772" y="528" width="336" height="22" fill="#F8FAFC"/>
+<text x="1828" y="543" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">is_active</text>
+<text x="2100" y="543" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">BOOLEAN  NN</text>
+<text x="1828" y="565" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">created_at</text>
+<text x="2100" y="565" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1770" y="675" width="340" height="154" rx="8" fill="#FFFFFF" stroke="#6B21A8" stroke-width="2"/>
+<rect x="1770" y="675" width="340" height="34" rx="8" fill="#6B21A8"/>
+<rect x="1770" y="693" width="340" height="16" fill="#6B21A8"/>
+<text x="1782" y="697" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">user_cosmetics</text>
+<rect x="1778" y="716" width="42" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1799.0" y="727.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK/FK</text>
+<text x="1828" y="728" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">user_id</text>
+<text x="2100" y="728" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1772" y="735" width="336" height="22" fill="#F8FAFC"/>
+<rect x="1778" y="738" width="42" height="16" rx="3" fill="#FEF3C7"/>
+<text x="1799.0" y="749.5" text-anchor="middle" font-family="Consolas, monospace" font-size="10" font-weight="700" fill="#92400E">PK/FK</text>
+<text x="1828" y="750" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="700" fill="#0F172A">cosmetic_id</text>
+<text x="2100" y="750" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<text x="1828" y="772" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">quantity</text>
+<text x="2100" y="772" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">INTEGER  NN</text>
+<rect x="1772" y="779" width="336" height="22" fill="#F8FAFC"/>
+<text x="1828" y="794" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">is_equipped</text>
+<text x="2100" y="794" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">BOOLEAN  NN</text>
+<text x="1828" y="816" font-family="Consolas, Segoe UI, monospace" font-size="11.5" font-weight="500" fill="#0F172A">acquired_at</text>
+<text x="2100" y="816" text-anchor="end" font-family="Consolas, monospace" font-size="10.5" fill="#64748B">TIMESTAMP  NN</text>
+</g>
+        <g filter="url(#shadow)">
+          <rect x="1730" y="955" width="395" height="175" rx="10" fill="#FFF7ED" stroke="#C2410C" stroke-width="1.5"/>
+          <rect x="1730" y="955" width="395" height="30" rx="10" fill="#9A3412"/>
+          <rect x="1730" y="971" width="395" height="14" fill="#9A3412"/>
+          <text x="1744" y="975" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Key PostgreSQL Constraints &amp; Security</text>
+          <text x="1744" y="1007" font-family="Consolas, monospace" font-size="10.2" fill="#1E293B">- chk_tasks_completed_at / chk_project_tasks_completed_at</text>
+          <text x="1744" y="1027" font-family="Consolas, monospace" font-size="10.2" fill="#1E293B">- uq_one_leader_per_project (partial unique index)</text>
+          <text x="1744" y="1047" font-family="Consolas, monospace" font-size="10.2" fill="#1E293B">- 5 performance indexes + FOR UPDATE row locks</text>
+          <text x="1744" y="1067" font-family="Consolas, monospace" font-size="10.2" fill="#1E293B">- balance = SUM(point_transactions.points_delta)</text>
+          <text x="1744" y="1087" font-family="Consolas, monospace" font-size="10.2" fill="#1E293B">- Role missyapp: DML only (SELECT/INSERT/UPDATE/DELETE)</text>
+          <text x="1744" y="1107" font-family="Consolas, monospace" font-size="10.2" fill="#1E293B">- CHECK constraints on status, priority, rarity, hex</text>
+        </g>
+        <g>
+<rect x="1730" y="1155" width="395" height="260" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="1730" y="1155" width="395" height="32" rx="10" fill="#0F172A"/>
+<rect x="1730" y="1173" width="395" height="14" fill="#0F172A"/>
+<text x="1744" y="1176" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Crow's Foot Notation Legend</text>
+<line x1="1748" y1="1209" x2="1794" y2="1209" stroke="#334155" stroke-width="2"/>
+<line x1="1787.0" y1="1216.5" x2="1787.0" y2="1201.5" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="1781.0" y1="1216.5" x2="1781.0" y2="1201.5" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="1808" y="1213" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B">One and only one (Mandatory 1)</text>
+<line x1="1748" y1="1235" x2="1794" y2="1235" stroke="#334155" stroke-width="2"/>
+<line x1="1787.0" y1="1242.5" x2="1787.0" y2="1227.5" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1779.0" cy="1235.0" r="4.5" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+<text x="1808" y="1239" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B">Zero or one (Optional 0..1)</text>
+<line x1="1748" y1="1261" x2="1794" y2="1261" stroke="#334155" stroke-width="2"/>
+<line x1="1782.0" y1="1261.0" x2="1794.0" y2="1268.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="1782.0" y1="1261.0" x2="1794.0" y2="1254.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="1782.0" y1="1261.0" x2="1794.0" y2="1261.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="1779.0" y1="1268.5" x2="1779.0" y2="1253.5" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<text x="1808" y="1265" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B">One or many (Mandatory 1..N)</text>
+<line x1="1748" y1="1287" x2="1794" y2="1287" stroke="#334155" stroke-width="2"/>
+<line x1="1782.0" y1="1287.0" x2="1794.0" y2="1294.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="1782.0" y1="1287.0" x2="1794.0" y2="1280.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<line x1="1782.0" y1="1287.0" x2="1794.0" y2="1287.0" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+<circle cx="1776.0" cy="1287.0" r="4.5" fill="#FFFFFF" stroke="#334155" stroke-width="2"/>
+<text x="1808" y="1291" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B">Zero or many (Optional 0..N)</text>
+<line x1="1748" y1="1317" x2="1794" y2="1317" stroke="#334155" stroke-width="2"/>
+<text x="1808" y="1321" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B">Identifying / Mandatory FK</text>
+<line x1="1748" y1="1341" x2="1794" y2="1341" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="1808" y="1345" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#1E293B">Non-identifying / Nullable FK</text>
+<text x="1746" y="1377" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#475569">All 15 relational tables | Crow&#x27;s Foot notation</text>
+</g>
+</svg>

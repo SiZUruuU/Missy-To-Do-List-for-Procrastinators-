@@ -34,4 +34,5 @@ goto wait_loop
 
 :launch_client
 echo Server is ready! Launching MISSY Client...
+set MISSY_API_URL=http://localhost:7070
 call mvn -pl client exec:java

@@ -23,9 +23,12 @@ import java.awt.Dimension;
 public class MissyClient {
 
     public static void main(String[] args) {
-        String baseUrl = System.getenv("MISSY_API_URL");
+        String baseUrl = System.getProperty("missy.api.url");
         if (baseUrl == null || baseUrl.isBlank()) {
-            baseUrl = "http://localhost:7070";
+            baseUrl = System.getenv("MISSY_API_URL");
+        }
+        if (baseUrl == null || baseUrl.isBlank()) {
+            baseUrl = "https://missy-to-do-list-for-procrastinators.onrender.com";
         }
         final String apiUrl = baseUrl;
         final boolean fresh = java.util.Arrays.asList(args).contains("--fresh");
